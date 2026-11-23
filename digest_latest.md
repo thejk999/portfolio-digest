@@ -1,26 +1,26 @@
-# Weekly Portfolio Digest — 2026-11-16
+# Weekly Portfolio Digest — 2026-11-23
 
 ## Movers
 
 **Up:**
-- KO +4.9% — Coca-Cola hit a new all-time high this week. (no specific catalyst in news)
-- PG +4.4% — Procter & Gamble hit a 52-week high this week. (no specific catalyst in news)
+- ZAL.DE: +1.8% — (no specific catalyst in news)
+- MCD: +1.1% — (no specific catalyst in news)
 
 **Down:**
-- ONON -11.5% — (no specific catalyst in news)
-- MSFT -1.9% — Microsoft suffered a service outage, reported by Barron's as coming "at the worst possible time for the stock."
+- DUOL: -11.2% — (no specific catalyst in news)
+- NKE: -11.0% — Nike shares fell following its Investor Day presentation; headlines state the turnaround plan "drew scrutiny" and "spooked investors," though no specific financial figure explaining the drop appears in the headlines.
 
 ---
 
 ## Newsworthy
 
-- **McDonald's expanded its partnership with Uber** to extend delivery reach. The headlines describe it as an expansion of an existing relationship, not a new contract. For a long-term holder, delivery penetration matters because it adds a revenue channel that doesn't require new restaurant builds.
+- **Nike Investor Day turnaround plan rejected by market.** Nike held an Investor Day on Nov. 17 and shares fell 6.3% the same day. The headlines describe the plan as having "spooked investors" without disclosing a specific metric, but the market reaction to a formal strategic presentation is a named event. A long-term holder should track whether the turnaround plan produces measurable revenue stabilisation in upcoming quarters, since the market's immediate rejection signals low confidence in management's credibility right now.
 
-- **Nike is holding an investor event** focused on presenting its cost-cutting plans, described by TipRanks as the company preparing to face direct investor questions. Nike's stock is near decade lows. How management frames a path back to margin recovery at this event will be a concrete test of whether the turnaround thesis is on track or still vague.
+- **Disney announced a dividend increase and $9 billion share buyback.** The stock hit a 52-week high this week alongside those capital return announcements. Returning $9 billion to shareholders via buybacks reduces share count, which mechanically increases earnings per share over time — a direct positive for long-term holders.
 
-- **Duolingo faces a securities class action deadline of December 7, 2026**, flagged by both Levi & Korsinsky and Kaplan Fox. Two separate law firms publicizing the same deadline indicates an active lawsuit, not just a filing notice. Securities class actions can result in cash settlements and management distraction, though they rarely threaten the core business unless fraud is alleged at the operational level.
+- **Zalando saw managerial share acquisition.** A named manager bought ZAL.DE shares, disclosed in regulatory filings on Nov. 23 (size not disclosed). Insider buying — where someone with direct knowledge of the business uses personal money to buy stock — is a named, specific event worth noting, even if the size is unknown.
 
-- **Spotify landed on United Airlines seatbacks** as an in-flight entertainment option, per Simply Wall St. This is a named distribution partnership adding a new user acquisition surface. For a subscription business, low-friction exposure to captive audiences is a direct funnel to premium conversion.
+- **Coca-Cola valuation flagged at 25-year high.** Barron's specifically stated KO's valuation is the highest in 25 years. A valuation at a generational peak means less margin of safety if earnings disappoint; a long-term holder should weigh whether the current price already reflects the full growth story.
 
 ---
 
@@ -32,7 +32,7 @@ None — quiet week.
 
 ## One thing worth reading
 
-**"If You Had Invested $10,000 in the Vanguard S&P 500 ETF (VOO) in 2016, Here's What You Would Have Today"** — Yahoo Finance. For a 16-year-old investor, the single most useful mental model to build early is what compounding looks like across a decade in a broad index. This article puts a concrete dollar figure on it, which is more instructive than any abstract explanation of compound growth.
+**"The S&P 500 Has More Than Tripled in 10 Years, Even After Its Latest Pullback. Here's What $1,000 in VOO Could Have Become."** (Yahoo Finance, Nov. 21) — Useful for a learner-investor to see a concrete, numbers-based illustration of long-term compounding inside an index fund you already hold.
 
 ---
 
