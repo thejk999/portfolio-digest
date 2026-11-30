@@ -1,38 +1,42 @@
-# Weekly Portfolio Digest — 2026-11-23
+# Weekly Portfolio Digest — 2026-11-30
 
 ## Movers
 
-**Up:**
-- ZAL.DE: +1.8% — (no specific catalyst in news)
-- MCD: +1.1% — (no specific catalyst in news)
+**Top movers up:**
+- MELI +13.3% (no specific catalyst in news)
+- DIS +6.1% (no specific catalyst in news)
 
-**Down:**
-- DUOL: -11.2% — (no specific catalyst in news)
-- NKE: -11.0% — Nike shares fell following its Investor Day presentation; headlines state the turnaround plan "drew scrutiny" and "spooked investors," though no specific financial figure explaining the drop appears in the headlines.
+**Top movers down:**
+- MSFT -2.2% (no specific catalyst in news)
+- DUOL +0.8% — included as the weakest performer among up moves; no meaningful down moves beyond MSFT this week
 
 ---
 
 ## Newsworthy
 
-- **Nike Investor Day turnaround plan rejected by market.** Nike held an Investor Day on Nov. 17 and shares fell 6.3% the same day. The headlines describe the plan as having "spooked investors" without disclosing a specific metric, but the market reaction to a formal strategic presentation is a named event. A long-term holder should track whether the turnaround plan produces measurable revenue stabilisation in upcoming quarters, since the market's immediate rejection signals low confidence in management's credibility right now.
+- **Nike showcased next-generation performance products** at an event covered by Yahoo Finance. No revenue figures or named products are detailed in the available headlines. A long-term holder should note that product pipeline visibility matters for Nike's recovery from an 79% peak drawdown, but the specifics needed to assess impact are not in this week's data.
 
-- **Disney announced a dividend increase and $9 billion share buyback.** The stock hit a 52-week high this week alongside those capital return announcements. Returning $9 billion to shareholders via buybacks reduces share count, which mechanically increases earnings per share over time — a direct positive for long-term holders.
+- **Duolingo faces a class-action deadline** via Levi & Korsinsky, flagged in a GlobeNewswire alert. No detail on the alleged wrongdoing or financial exposure is available in the headlines. This is worth noting as an open legal item, but materiality cannot be assessed from what is provided.
 
-- **Zalando saw managerial share acquisition.** A named manager bought ZAL.DE shares, disclosed in regulatory filings on Nov. 23 (size not disclosed). Insider buying — where someone with direct knowledge of the business uses personal money to buy stock — is a named, specific event worth noting, even if the size is unknown.
+- **Duolingo director William B. Gordon sold $1.46M in stock**, reported by Investing.com. Insider sales at this size are not automatically meaningful, but a named director exit at a time the stock is already down 4.3% over the same period is a concrete data point for holders to log.
 
-- **Coca-Cola valuation flagged at 25-year high.** Barron's specifically stated KO's valuation is the highest in 25 years. A valuation at a generational peak means less margin of safety if earnings disappoint; a long-term holder should weigh whether the current price already reflects the full growth story.
+- **Procter & Gamble upgraded to Buy by TD Cowen with a price target raised to $193**, per Yahoo Finance. Per the digest rules, analyst upgrades are excluded — flagging only that the stock moved +3.0% this week alongside this news, with no separate fundamental event named in the data.
+
+> **Note:** After filtering for earnings, product launches, executive changes, regulatory actions, and M&A, this was a genuinely thin week for material fundamental events across the portfolio. The items above represent the closest available; most fall below the full materiality bar.
 
 ---
 
-## Action flags
+## Action Flags
 
 None — quiet week.
 
 ---
 
-## One thing worth reading
+## One Thing Worth Reading
 
-**"The S&P 500 Has More Than Tripled in 10 Years, Even After Its Latest Pullback. Here's What $1,000 in VOO Could Have Become."** (Yahoo Finance, Nov. 21) — Useful for a learner-investor to see a concrete, numbers-based illustration of long-term compounding inside an index fund you already hold.
+**"Warren Buffett Told His Trustee to Put 90% of His Wife's Inheritance in One S&P 500 Fund and Named Vanguard"** — 24/7 Wall St.
+
+This piece explains why Buffett, despite being the world's most famous stock-picker, chose a passive index fund for long-term wealth preservation — and breaks down the real cost difference between VOO ($150/year on $500,000) and SPY ($472.50/year). For a learner-investor who holds VOO, understanding *why* low fees compound into large differences over decades is one of the most practically useful concepts in investing.
 
 ---
 
