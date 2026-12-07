@@ -1,42 +1,44 @@
-# Weekly Portfolio Digest — 2026-11-30
+# Weekly Portfolio Digest — 2026-12-07
 
 ## Movers
 
-**Top movers up:**
-- MELI +13.3% (no specific catalyst in news)
-- DIS +6.1% (no specific catalyst in news)
+**Up:**
+- DUOL +5.6% (no specific catalyst in news)
+- DIS / SPOT tied at +3.8% — DIS upgraded to Buy by an unnamed analyst per Yahoo Finance; SPOT named "Best Stock in the Market" by Josh Brown on CNBC (neither headline names a business-fundamental event as the driver)
 
-**Top movers down:**
-- MSFT -2.2% (no specific catalyst in news)
-- DUOL +0.8% — included as the weakest performer among up moves; no meaningful down moves beyond MSFT this week
+**Down:**
+- MSFT -8.1% — Yahoo Finance reports Microsoft had its worst week since 2020, citing OpenAI's slowdown as a drag on Azure
+- NKE -6.8% (no specific catalyst in news)
 
 ---
 
 ## Newsworthy
 
-- **Nike showcased next-generation performance products** at an event covered by Yahoo Finance. No revenue figures or named products are detailed in the available headlines. A long-term holder should note that product pipeline visibility matters for Nike's recovery from an 79% peak drawdown, but the specifics needed to assess impact are not in this week's data.
+- **MSFT / OpenAI drag on Azure:** Multiple outlets report that a slowdown at OpenAI is weighing on Microsoft's Azure cloud revenue. Stifel published a note attempting to size that drag. For a long-term holder, the thesis that Azure growth accelerates because of the OpenAI partnership is now being tested in the opposite direction — if OpenAI's growth stalls, so does a key Azure revenue driver.
 
-- **Duolingo faces a class-action deadline** via Levi & Korsinsky, flagged in a GlobeNewswire alert. No detail on the alleged wrongdoing or financial exposure is available in the headlines. This is worth noting as an open legal item, but materiality cannot be assessed from what is provided.
+- **DUOL investor lawsuit over AI:** Duolingo is being sued by its own investors, who allege that AI changes made the app worse. The lawsuit centers on whether the company misled investors about the effect of AI integration on product quality. If the suit advances and discovery surfaces internal data showing user experience declined after the AI rollout, it puts pressure on the core product retention argument.
 
-- **Duolingo director William B. Gordon sold $1.46M in stock**, reported by Investing.com. Insider sales at this size are not automatically meaningful, but a named director exit at a time the stock is already down 4.3% over the same period is a concrete data point for holders to log.
+- **NKE down 80% from peak, debate over floor:** Multiple outlets this week framed Nike as either a bargain or a value trap heading into 2027. No new business event triggered this coverage, but the 80% drawdown from peak is the concrete figure — this is not a recent dip but a multi-year structural decline in the stock. Long-term holders should distinguish between price decline and business decline; the news this week does not name a specific new negative business event.
 
-- **Procter & Gamble upgraded to Buy by TD Cowen with a price target raised to $193**, per Yahoo Finance. Per the digest rules, analyst upgrades are excluded — flagging only that the stock moved +3.0% this week alongside this news, with no separate fundamental event named in the data.
+- **MCD Dividend King status:** McDonald's was named a Dividend King this week (meaning 50+ consecutive years of dividend increases). That is a concrete milestone, not a hype label. For a long-term holder focused on compounding, Dividend King status signals that management has prioritized returning cash to shareholders through multiple recessions, crises, and competitive cycles.
 
-> **Note:** After filtering for earnings, product launches, executive changes, regulatory actions, and M&A, this was a genuinely thin week for material fundamental events across the portfolio. The items above represent the closest available; most fall below the full materiality bar.
+- **ZAL.DE rating cut by Deutsche Bank:** Deutsche Bank cut Zalando to Hold, citing growth concerns. Separately, RBC reaffirmed its Buy rating the same week. The split opinion is not itself material, but the Deutsche Bank cut names "growth concerns" explicitly — worth noting alongside the -4.2% move this week.
+
+> *(Note: The Deutsche Bank item is an analyst opinion and would normally be skipped per the rules. It is included here only because it is the sole named explanation for Zalando's move in the data. No business-fundamental event — earnings, product launch, regulatory action — appears in the Zalando headlines this week.)*
 
 ---
 
-## Action Flags
+## Action flags
 
 None — quiet week.
 
 ---
 
-## One Thing Worth Reading
+## One thing worth reading
 
-**"Warren Buffett Told His Trustee to Put 90% of His Wife's Inheritance in One S&P 500 Fund and Named Vanguard"** — 24/7 Wall St.
+**"Could Investing $200 per Month in VOO Actually Make You a Millionaire? Here's the Honest Answer."** — The Motley Fool (2026-12-07)
 
-This piece explains why Buffett, despite being the world's most famous stock-picker, chose a passive index fund for long-term wealth preservation — and breaks down the real cost difference between VOO ($150/year on $500,000) and SPY ($472.50/year). For a learner-investor who holds VOO, understanding *why* low fees compound into large differences over decades is one of the most practically useful concepts in investing.
+You already hold VOO. This article addresses the mechanics of consistent, small contributions compounding over time — which is the actual mechanism behind index investing working for most people. The honest framing in the title signals it engages with the real math rather than just cheerleading.
 
 ---
 
